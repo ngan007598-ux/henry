@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="SceneDeal Credit Gift Card 글로벌 온·오프라인 크레딧 네트워크 마스터 기획서">
+  <title>SceneDeal Credit Gift Card · Master Project Plan</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+  <aside class="sidebar" id="sidebar" aria-label="문서 목차">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"><i></i></span>
+      <div><strong>SceneDeal</strong><small>Credit Network</small></div>
+    </div>
+    <div class="doc-meta"><span class="status-dot"></span> Master Project Plan v1.0</div>
+    <nav id="toc">
+      <a href="#s01"><b>01</b><span>Executive Summary</span></a>
+      <a href="#s02"><b>02</b><span>비전과 목표</span></a>
+      <a href="#s03"><b>03</b><span>제품·카드 8종</span></a>
+      <a href="#s04"><b>04</b><span>고객 이용 흐름</span></a>
+      <a href="#s05"><b>05</b><span>파트너 생태계</span></a>
+      <a href="#s06"><b>06</b><span>사업모델·GTM</span></a>
+      <a href="#s07"><b>07</b><span>플랫폼 아키텍처</span></a>
+      <a href="#s08"><b>08</b><span>원장·API·정산</span></a>
+      <a href="#s09"><b>09</b><span>보안·운영</span></a>
+      <a href="#s10"><b>10</b><span>법률·회계 게이트</span></a>
+      <a href="#s11"><b>11</b><span>예산·조직</span></a>
+      <a href="#s12"><b>12</b><span>90일 로드맵</span></a>
+      <a href="#s13"><b>13</b><span>KPI·의사결정</span></a>
+    </nav>
+    <div class="sidebar-actions">
+      <button id="printBtn" type="button">PDF로 인쇄</button>
+      <a href="master-plan.md" download>원문 내려받기</a>
+    </div>
+  </aside>
+
+  <header class="mobile-bar">
+    <button id="menuBtn" aria-expanded="false" aria-controls="sidebar"><span></span><span></span><span></span><em>목차</em></button>
+    <strong>SceneDeal Credit</strong>
+    <span>v1.0</span>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-copy">
+        <div class="eyebrow">GLOBAL AI &amp; ENTERTAINMENT CREDIT MARKETPLACE</div>
+        <h1>하나의 카드로<br><span>더 많은 가능성</span>을 연결합니다.</h1>
+        <p>디지털과 실물, 온라인과 오프라인, AI 제작 플랫폼과 콘텐츠 서비스를 하나의 안전한 크레딧 유통망으로 연결하는 SceneDeal의 통합 실행 기준서.</p>
+        <div class="hero-pills"><span>USD 10 · 30 · 50 · 100</span><span>Digital + Physical</span><span>90-Day Pilot</span></div>
+        <div class="hero-note"><b>문서 기준일</b> 2026.12.03 <i></i> <b>상태</b> 실행 승인안</div>
+      </div>
+      <div class="hero-art">
+        <img src="assets/illustrations/ecosystem.png" alt="마스코트가 AI 제작, 콘텐츠, 기프트카드, 가맹점을 연결하는 크레딧 생태계">
+        <div class="hero-float"><small>초기 핵심</small><strong>TON TV</strong><span>Closed-loop MVP</span></div>
+      </div>
+      <a class="scroll-cue" href="#s01" aria-label="첫 섹션으로 이동">↓</a>
+    </section>
+
+    <div class="content-wrap">
+      <section class="chapter" id="s01">
+        <div class="chapter-head"><span>01</span><div><small>EXECUTIVE SUMMARY</small><h2>카드가 아니라, 크레딧 유통 인프라를 만든다</h2></div></div>
+        <p class="lead">SceneDeal Credit Gift Card는 카드 발행·판매·활성화·원장·교환·정산을 통합해 AI 제작 플랫폼, 콘텐츠 서비스, 기업 고객, 리셀러와 오프라인 가맹점을 연결하는 B2B2C 플랫폼이다.</p>
+        <div class="metric-grid">
+          <article><strong>4</strong><span>유료 권종</span><small>USD 10 / 30 / 50 / 100</small></article>
+          <article><strong>2</strong><span>발행 형태</span><small>디지털 + 실물</small></article>
+          <article><strong>90</strong><span>파일럿 일수</span><small>TON TV부터 검증</small></article>
+          <article><strong>5–10</strong><span>시범 가맹점</span><small>호치민 관리형 파일럿</small></article>
+        </div>
+        <div class="split-callout">
+          <div><small>핵심 가설</small><h3>반복 구매가 일어나는 크레딧 시장</h3><p>AI 생성·수정·고해상도 출력과 콘텐츠 잠금 해제는 반복 결제를 만든다. SceneDeal은 분리된 서비스와 유통 채널을 한 거래·정산 계층으로 연결한다.</p></div>
+          <div class="decision"><small>승인 요청</small><ul><li>4개 유료 권종 + 비현금성 $0 Promo Pass</li><li>Store · Wallet · Ledger · TON TV · Admin</li><li>USD 39K–75K 기본 예산 + 15% 예비비</li><li>90일 후 KPI 기반 정식 출시 재승인</li></ul></div>
+        </div>
+        <div class="notice"><b>중요 전제</b><p>Kling AI, Higgsfield, Runway, Pika 등은 확정 제휴사가 아닌 협상 후보다. 공식 유통 계약과 기술·정산 조건이 확인된 뒤에만 상품을 판매한다.</p></div>
+      </section>
+
+      <section class="chapter" id="s02">
+        <div class="chapter-head"><span>02</span><div><small>VISION &amp; PRINCIPLES</small><h2>폐쇄형 검증에서 글로벌 네트워크까지</h2></div></div>
+        <div class="quote"><p>“One Gift Card. More Possibilities.”</p><span>AI 제작 · 디지털 엔터테인먼트 · 기업 리워드 · 오프라인 소비</span></div>
+        <div class="principles">
+          <article><b>원장 우선</b><p>잔액은 수정 가능한 숫자가 아니라 불변 double-entry 원장의 합계다.</p></article>
+          <article><b>권리 확인 후 판매</b><p>어필리에이트 가입을 재판매 권한으로 해석하지 않는다.</p></article>
+          <article><b>폐쇄형부터 확장</b><p>TON TV 상품 교환을 검증하고 외부·오프라인으로 넓힌다.</p></article>
+          <article><b>채널 통합</b><p>디지털과 실물 카드는 같은 상태·원장·정산 체계를 사용한다.</p></article>
+          <article><b>가정과 실적 분리</b><p>후보·계획·시나리오와 계약·운영 실적을 명확히 구분한다.</p></article>
+          <article><b>규제 게이트</b><p>다가맹점 기능은 법률 의견과 인가 구조가 갖춰진 뒤 연다.</p></article>
+        </div>
+        <div class="stage-line">
+          <div><b>0</b><span>승인</span><small>정책·법무</small></div><i></i><div><b>1</b><span>MVP</span><small>TON TV</small></div><i></i><div><b>2</b><span>Partners</span><small>AI·콘텐츠</small></div><i></i><div><b>3</b><span>Distribution</span><small>B2B·리셀러</small></div><i></i><div><b>4</b><span>Merchant</span><small>QR 파일럿</small></div><i></i><div><b>5</b><span>Network</span><small>다국가</small></div>
+        </div>
+      </section>
+
+      <section class="chapter cards-chapter" id="s03">
+        <div class="chapter-head"><span>03</span><div><small>PRODUCT PORTFOLIO</small><h2>유료 카드 8종과 $0 Promo Pass</h2></div></div>
+        <p class="lead">사용자 제공 원본 중 $10·$30·$50 각 2종을 선별하고, 같은 캐릭터·시각 언어로 $100 2종을 보완했다. 전면 브랜드는 SceneDeal이며 TON TV 로고는 사용하지 않는다.</p>
+        <div class="filter-row" role="group" aria-label="권종 필터"><button class="active" data-filter="all">전체 8종</button><button data-filter="10">$10</button><button data-filter="30">$30</button><button data-filter="50">$50</button><button data-filter="100">$100</button></div>
+        <div class="card-gallery">
+          <figure data-denom="10"><button class="image-button"><img src="assets/cards/usd10-a.png" alt="SceneDeal USD 10 네온 글로우 카드"></button><figcaption><b>USD 10 · Neon Friends</b><span>Entry A</span></figcaption></figure>
+          <figure data-denom="10"><button class="image-button"><img src="assets/cards/usd10-b.png" alt="SceneDeal USD 10 네온 시네마틱 카드"></button><figcaption><b>USD 10 · Cinematic</b><span>Entry B</span></figcaption></figure>
+          <figure data-denom="30"><button class="image-button"><img src="assets/cards/usd30-a.png" alt="SceneDeal USD 30 시네마 카드"></button><figcaption><b>USD 30 · Movie Night</b><span>Standard A</span></figcaption></figure>
+          <figure data-denom="30"><button class="image-button"><img src="assets/cards/usd30-b.png" alt="SceneDeal USD 30 홀로그램 카드"></button><figcaption><b>USD 30 · Hologram</b><span>Standard B</span></figcaption></figure>
+          <figure data-denom="50"><button class="image-button"><img src="assets/cards/usd50-a.png" alt="SceneDeal USD 50 네온 플러시 카드"></button><figcaption><b>USD 50 · Neon Plush</b><span>Premium A</span></figcaption></figure>
+          <figure data-denom="50"><button class="image-button"><img src="assets/cards/usd50-b.png" alt="SceneDeal USD 50 프리미엄 골드 카드"></button><figcaption><b>USD 50 · Premium Gold</b><span>Premium B</span></figcaption></figure>
+          <figure data-denom="100"><button class="image-button"><img src="assets/cards/usd100-a.png" alt="SceneDeal USD 100 블랙 골드 카드"></button><figcaption><b>USD 100 · Black Gold</b><span>Creator A</span></figcaption></figure>
+          <figure data-denom="100"><button class="image-button"><img src="assets/cards/usd100-b.png" alt="SceneDeal USD 100 비비드 카드"></button><figcaption><b>USD 100 · Vivid Business</b><span>Creator B</span></figcaption></figure>
+        </div>
+        <div class="promo-pass"><img src="assets/tibi-reference.webp" alt="SceneDeal 프로모션 마스코트"><div><small>PROMOTION ENTITLEMENT</small><h3><span>$0</span> Promo Pass</h3><p>현금성 잔액이 아닌 체험권·할인·특정 상품 1회 이용권. 양도·환불·현금교환·잔액합산을 금지하고 캠페인·대상·사용처·유효기간을 고정한다.</p></div></div>
+        <div class="two-col">
+          <article><h3>Digital</h3><ul><li>결제 후 즉시 발급 또는 risk hold</li><li>선물·등록·잔액·이력·분쟁</li><li>PIN 원문 미저장, 동적 QR</li></ul></article>
+          <article><h3>Physical</h3><ul><li>PVC/프리미엄 종이, 가림 PIN</li><li>판매 승인 전 가치 0 상태</li><li>배치·재고·활성화·반품 추적</li></ul></article>
+        </div>
+      </section>
+
+      <section class="chapter" id="s04">
+        <div class="chapter-head"><span>04</span><div><small>CUSTOMER JOURNEY</small><h2>구매에서 사용·환불까지 끊김 없는 흐름</h2></div></div>
+        <div class="journey">
+          <div><b>1</b><h3>선택·결제</h3><p>권종, 디지털/실물, 본인/선물 선택. PSP 인증 후 위험 평가.</p></div>
+          <div><b>2</b><h3>발행·등록</h3><p>Issuing Engine 발행, 원장 기록, 본인 인증 후 Wallet 등록.</p></div>
+          <div><b>3</b><h3>상품 선택</h3><p>지역·가격·재고·환산율·한도를 확인하고 partner package 선택.</p></div>
+          <div><b>4</b><h3>Hold</h3><p>잔액을 원자적으로 보류하고 Partner Adapter 또는 Merchant QR 호출.</p></div>
+          <div><b>5</b><h3>Capture</h3><p>성공 시 지급·원장·영수증·정산 라인을 동시에 확정.</p></div>
+          <div><b>6</b><h3>Reconcile</h3><p>실패·타임아웃·환불은 release/reversal과 대사 큐로 처리.</p></div>
+        </div>
+        <figure class="wide-image"><img src="assets/illustrations/merchant-qr.png" alt="카페에서 QR 결제를 사용하는 고객과 가맹점, SceneDeal 마스코트"><figcaption>오프라인 파일럿은 별도 POS 없이 모바일 웹/PWA와 동적 QR로 시작한다.</figcaption></figure>
+        <div class="two-col">
+          <article><h3>고객 QR</h3><p>Wallet이 60~120초짜리 서명 토큰을 만든다. 가맹점 PWA가 스캔하고 서버 승인 결과로만 완료한다.</p></article>
+          <article><h3>매장 QR</h3><p>고객이 매장 식별자를 스캔하고 금액을 확인·승인한다. 정적 QR에는 비밀값을 넣지 않는다.</p></article>
+        </div>
+      </section>
+
+      <section class="chapter" id="s05">
+        <div class="chapter-head"><span>05</span><div><small>PARTNER ECOSYSTEM</small><h2>TON TV에서 시작해 AI·B2B·리셀러·가맹점으로</h2></div></div>
+        <div class="ecosystem-map">
+          <div class="center-node"><span>SceneDeal</span><small>Credit Network</small></div>
+          <div class="node n1"><b>TON TV</b><small>최초 closed-loop</small></div>
+          <div class="node n2"><b>AI Platforms</b><small>Kling · Higgsfield · Runway · Pika*</small></div>
+          <div class="node n3"><b>B2B</b><small>기업 · 스튜디오 · 대행사</small></div>
+          <div class="node n4"><b>Resellers</b><small>지역·오프라인 유통</small></div>
+          <div class="node n5"><b>Merchants</b><small>카페 · 스튜디오 · 코워킹</small></div>
+          <div class="node n6"><b>Creators</b><small>제작 → 유통 → 재구매</small></div>
+        </div>
+        <p class="caption-note">* AI 플랫폼은 공식 유통 계약 협상 후보이며 현재 제휴 확정을 의미하지 않는다.</p>
+        <div class="contract-grid">
+          <article><h3>파트너 계약</h3><p>재판매 권한, 지역·채널, 공급가, API/바우처, SLA, 환불, 정산, 상표와 데이터 책임.</p></article>
+          <article><h3>리셀러</h3><p>공급가, 최소 주문, 재고·활성화 권한, 신용한도, 보증금, 차지백과 서브리셀러 통제.</p></article>
+          <article><h3>B2B 대량 발행</h3><p>CSV/API 주문, 예약 발송, 비용센터, 인보이스, 수신자 관리와 사용률 리포트.</p></article>
+          <article><h3>가맹점</h3><p>KYB, QR, 취소·환불, 일마감, 정산 명세, 공동 프로모션과 지원 SLA.</p></article>
+        </div>
+      </section>
+
+      <section class="chapter" id="s06">
+        <div class="chapter-head"><span>06</span><div><small>BUSINESS MODEL &amp; GTM</small><h2>10개 수익원과 단계적 시장 진입</h2></div></div>
+        <div class="revenue-list">
+          <span><b>01</b>판매·유통 수수료</span><span><b>02</b>도매 마진</span><span><b>03</b>B2B 대량 판매</span><span><b>04</b>리셀러 공급</span><span><b>05</b>가맹점 수수료*</span><span><b>06</b>정산 SaaS</span><span><b>07</b>화이트라벨</span><span><b>08</b>캠페인 운영</span><span><b>09</b>실물 제작·배송</span><span><b>10</b>기업 API·분석</span>
+        </div>
+        <p class="caption-note">* 법률 게이트 L3 통과 후에만 적용. 미사용 잔액은 법률·회계 확정 전 수익으로 계획하지 않는다.</p>
+        <div class="table-wrap"><table><thead><tr><th>월간 시나리오</th><th>보수적</th><th>기준</th><th>성장</th></tr></thead><tbody><tr><th>판매량</th><td>1,000장</td><td>5,000장</td><td>20,000장</td></tr><tr><th>평균 판매가</th><td>$30</td><td>$50</td><td>$50</td></tr><tr><th>GMV</th><td>$30,000</td><td>$250,000</td><td>$1,000,000</td></tr><tr><th>가정 take rate</th><td>8%</td><td>10%</td><td>10%</td></tr><tr><th>월 총수수료</th><td>$2,400</td><td>$25,000</td><td>$100,000</td></tr></tbody></table></div>
+        <div class="gtm-steps"><div><b>01</b><h3>TON TV</h3><p>구매→교환→정산 검증</p></div><div><b>02</b><h3>AI Creators</h3><p>반복 구매·프로젝트 패키지</p></div><div><b>03</b><h3>B2B / Reseller</h3><p>대량 발행·지역 유통</p></div><div><b>04</b><h3>Merchant Pilot</h3><p>호치민 5~10곳, 규제 승인형</p></div></div>
+      </section>
+
+      <section class="chapter" id="s07">
+        <div class="chapter-head"><span>07</span><div><small>PLATFORM ARCHITECTURE</small><h2>API-first, 원장 중심, 채널 공통 구조</h2></div></div>
+        <div class="architecture">
+          <div class="layer"><b>Channels</b><span>Web Store</span><span>Wallet</span><span>Merchant PWA</span><span>Admin</span><span>Partner Dashboard</span></div>
+          <i>↓</i>
+          <div class="layer emphasis"><b>Core Services</b><span>Orders</span><span>Issuing</span><span>Ledger</span><span>Redemption</span><span>Promotion</span><span>Settlement</span><span>Risk</span></div>
+          <i>↓</i>
+          <div class="layer"><b>Adapters</b><span>TON TV</span><span>AI Platforms</span><span>PSP</span><span>Merchant</span><span>Email/SMS</span><span>Accounting</span></div>
+          <i>↓</i>
+          <div class="layer dark"><b>Data &amp; Control</b><span>PostgreSQL</span><span>Event Outbox</span><span>KMS</span><span>Audit Log</span><span>Analytics</span><span>Backups</span></div>
+        </div>
+        <div class="two-col">
+          <article><h3>핵심 엔터티</h3><p>users, organizations, wallets, cards, batches, orders, payments, ledger_accounts, ledger_entries, holds, redemptions, partners, merchants, resellers, settlements, refunds, disputes, promotions, risk_events, audit_logs.</p></article>
+          <article><h3>일관성 규칙</h3><p>정수 minor unit, currency code, idempotency key, 원자적 잔액 검증, unknown 파트너 상태, outbox 이벤트, PII·비밀·원장 분리.</p></article>
+        </div>
+      </section>
+
+      <section class="chapter" id="s08">
+        <div class="chapter-head"><span>08</span><div><small>LEDGER · API · SETTLEMENT</small><h2>모든 금액은 추적 가능하고 되돌릴 수 있어야 한다</h2></div></div>
+        <figure class="wide-image"><img src="assets/illustrations/ledger-security.png" alt="SceneDeal 마스코트와 안전한 이중 원장, 감사 추적을 표현한 보안 일러스트"><figcaption>잔액 변경은 삭제·수정이 아니라 새로운 double-entry 거래와 reversal로 남긴다.</figcaption></figure>
+        <div class="ledger-flow"><span>PSP Receivable</span><b>판매</b><span>Stored Value Liability</span><b>사용</b><span>Partner Payable</span><b>수수료</b><span>SceneDeal Revenue</span></div>
+        <div class="api-grid">
+          <code>POST /v1/orders</code><code>POST /v1/cards/{id}/activate</code><code>POST /v1/cards/claim</code><code>GET /v1/wallet</code><code>POST /v1/redemptions</code><code>POST /v1/merchant-payments</code><code>POST /v1/refunds</code><code>POST /v1/partners/webhooks</code><code>GET /v1/settlements/{period}</code>
+        </div>
+        <div class="settlement-steps"><div><b>1</b><span>기간 스냅샷</span></div><div><b>2</b><span>거래·조정 집계</span></div><div><b>3</b><span>원장·파트너·PSP 3자 대사</span></div><div><b>4</b><span>차이 조사·지급 보류</span></div><div><b>5</b><span>Maker-Checker 승인</span></div><div><b>6</b><span>지급·참조값 확정</span></div></div>
+      </section>
+
+      <section class="chapter" id="s09">
+        <div class="chapter-head"><span>09</span><div><small>SECURITY &amp; OPERATIONS</small><h2>금전 가치 시스템으로 설계한다</h2></div></div>
+        <div class="security-grid">
+          <article><span>01</span><h3>Secrets</h3><p>카드번호·PIN 분리, PIN 해시, KMS와 키 회전, 전체 비밀 미표시.</p></article>
+          <article><span>02</span><h3>Identity</h3><p>관리자 MFA, 최소 권한 RBAC, 고위험 작업 2인 승인.</p></article>
+          <article><span>03</span><h3>Transactions</h3><p>idempotency, 원자성, 동적 QR, nonce, replay 방지.</p></article>
+          <article><span>04</span><h3>Monitoring</h3><p>이상거래, 감사 로그, 원장 대사, 알림·온콜·사고 대응.</p></article>
+          <article><span>05</span><h3>Resilience</h3><p>백업·복구 목표, 파트너 circuit breaker, DR 훈련.</p></article>
+          <article><span>06</span><h3>Scope</h3><p>PSP 토큰화를 사용해 PCI 범위를 최소화하고 결제정보를 보관하지 않는다.</p></article>
+        </div>
+        <div class="table-wrap"><table><thead><tr><th>위협</th><th>핵심 통제</th></tr></thead><tbody><tr><td>도난 결제수단 구매</td><td>3DS, velocity, 기기·계정 평판, risk hold</td></tr><tr><td>코드 추측</td><td>고엔트로피 코드, rate limit, lockout</td></tr><tr><td>실물 무단 활성화</td><td>판매 증빙, 위치·직원 권한, 배치 통제</td></tr><tr><td>QR 재사용</td><td>짧은 TTL, nonce, 서버 승인, 1회 사용</td></tr><tr><td>관리자 내부자</td><td>권한 분리, maker-checker, 행동 감사</td></tr></tbody></table></div>
+      </section>
+
+      <section class="chapter" id="s10">
+        <div class="chapter-head"><span>10</span><div><small>LEGAL &amp; ACCOUNTING GATES</small><h2>법률 승인이 곧 기능 플래그다</h2></div></div>
+        <div class="gate-list">
+          <article><b>L0</b><div><h3>IP Rights</h3><p>캐릭터·상표 서면 라이선스</p><small>미통과: 카드 양산·광고 금지</small></div></article>
+          <article><b>L1</b><div><h3>Closed-loop</h3><p>TON TV 상품권·환불 법률 의견</p><small>미통과: 내부 테스트만</small></div></article>
+          <article><b>L2</b><div><h3>Partner Resale</h3><p>공식 유통·지역·가격·API 권리</p><small>미통과: 해당 파트너 판매 금지</small></div></article>
+          <article><b>L3</b><div><h3>Merchant Payment</h3><p>선불·결제 라이선스 또는 인가사 계약</p><small>미통과: 다가맹점 결제 금지</small></div></article>
+          <article><b>L4</b><div><h3>Cross-border</h3><p>소비자·세금·FX·개인정보 검토</p><small>미통과: 해당 국가 판매 차단</small></div></article>
+        </div>
+        <div class="notice warning"><b>회계 원칙</b><p>카드 판매 총액을 즉시 SceneDeal 매출로 가정하지 않는다. 미사용 잔액, 파트너 지급채무, SceneDeal 수수료, 환불·차지백 준비금, 프로모션, FX와 breakage를 분리하고 본인·대리인 판단에 따라 총액·순액 인식을 확정한다.</p></div>
+      </section>
+
+      <section class="chapter" id="s11">
+        <div class="chapter-head"><span>11</span><div><small>BUDGET &amp; ORGANIZATION</small><h2>MVP 기본 예산 USD 39K–75K</h2></div></div>
+        <div class="budget-layout">
+          <div class="budget-total"><small>15% 예비비 포함</small><strong>$44,850<br>– $86,250</strong><p>결제 라이선스, 국제 보증금, 대규모 선불자금과 다국가 세무 구조는 제외.</p></div>
+          <div class="budget-bars">
+            <div><span>Gift Card · Wallet · Ledger</span><i style="--w:100%"></i><b>$12–20K</b></div><div><span>법률·회계</span><i style="--w:60%"></i><b>$5–12K</b></div><div><span>Merchant PWA · QR</span><i style="--w:50%"></i><b>$5–10K</b></div><div><span>제휴·프로모션</span><i style="--w:50%"></i><b>$5–10K</b></div><div><span>QA·보안·인프라</span><i style="--w:40%"></i><b>$4–8K</b></div><div><span>Admin · Settlement</span><i style="--w:35%"></i><b>$4–7K</b></div><div><span>기획·UI/UX</span><i style="--w:25%"></i><b>$3–5K</b></div><div><span>실물 카드</span><i style="--w:15%"></i><b>$1–3K</b></div>
+          </div>
+        </div>
+        <div class="team-row"><span>Project Sponsor</span><span>PM / Product</span><span>UX</span><span>Backend</span><span>Frontend / PWA</span><span>QA</span><span>DevOps / SRE</span><span>Security / Risk</span><span>Partnership</span><span>Marketing</span><span>Support</span><span>Finance / Legal</span></div>
+      </section>
+
+      <section class="chapter" id="s12">
+        <div class="chapter-head"><span>12</span><div><small>90-DAY ROADMAP</small><h2>정책 확정에서 제한 출시까지</h2></div></div>
+        <div class="roadmap">
+          <article><header><b>Day 1–15</b><span>구조 확정</span></header><ul><li>권종·환불·만료·Promo 정책</li><li>TON TV 상품·정산</li><li>L0/L1 법률 게이트</li><li>PRD·원장·API·테스트 계획</li></ul><footer>정책서 · PRD · 법무 체크리스트</footer></article>
+          <article><header><b>Day 16–45</b><span>MVP 개발</span></header><ul><li>Order·Issuing·Wallet</li><li>double-entry Ledger</li><li>TON TV Adapter·Admin</li><li>정산·보안·모니터링</li></ul><footer>End-to-end 스테이징 MVP</footer></article>
+          <article><header><b>Day 46–70</b><span>검증·제휴</span></header><ul><li>동시성·장애·환불·보안</li><li>3자 대사·정산 리허설</li><li>100~500명 파일럿 준비</li><li>AI 협상·가맹점 후보</li></ul><footer>테스트 보고서 · Go/No-Go</footer></article>
+          <article><header><b>Day 71–90</b><span>제한 출시</span></header><ul><li>승인 사용자 판매</li><li>지원·환불·fraud 운영</li><li>실물·QR 허용 범위 테스트</li><li>30일 성과 평가</li></ul><footer>정식 출시 의사결정안</footer></article>
+        </div>
+      </section>
+
+      <section class="chapter final-chapter" id="s13">
+        <div class="chapter-head"><span>13</span><div><small>KPI &amp; GO / NO-GO</small><h2>판매액보다 반복·마진·정확성을 본다</h2></div></div>
+        <div class="kpi-grid"><article><strong>≥80%</strong><span>활성화율</span></article><article><strong>≥60%</strong><span>사용 전환율</span></article><article><strong>≥20%</strong><span>30일 재구매율</span></article><article><strong>&lt;3%</strong><span>환불률</span></article><article><strong>&lt;0.3%</strong><span>Fraud loss / GMV</span></article><article><strong>≥99.5%</strong><span>파트너 지급 성공</span></article><article><strong>&lt;0.1%</strong><span>미해결 대사 차이</span></article><article><strong>≥95%</strong><span>문의 해결률</span></article></div>
+        <div class="go-grid">
+          <div><small>GO</small><ul><li>L0/L1 및 파트너별 L2 완료</li><li>Sev-1 보안·원장 결함 0</li><li>대사 차이 허용 범위 이내</li><li>지급·환불·복구 시나리오 통과</li><li>고객지원·온콜 운영 가능</li></ul></div>
+          <div><small>NO-GO / HOLD</small><ul><li>공식 재판매 권리 미확보</li><li>원장 불일치 또는 중복 지급</li><li>지속적 음수 contribution margin</li><li>환불·차지백 통제 불능</li><li>L3 없이 다가맹점 상용화</li></ul></div>
+        </div>
+        <div class="closing"><img src="assets/tibi-reference.webp" alt="SceneDeal 마스코트"><div><small>FINAL DIRECTION</small><h3>SceneDeal Credit Gift Card에서<br>SceneDeal Credit Network로.</h3><p>TON TV로 실제 흐름을 증명하고, 공식 계약과 규제 게이트를 통과한 파트너만 연결한다. 90일 뒤 반복 구매, 수수료 수익, 기여이익, 손실률과 정산 정확성으로 다음 투자를 결정한다.</p><a href="#top">맨 위로</a></div></div>
+        <footer class="page-footer"><span>SceneDeal Credit Network</span><p>본 문서는 2026년 12월 3일 기준 기획안이다. 제휴, 예산, 일정, 수익과 규제 판단은 계약·견적·법률·회계 검토 후 확정한다.</p></footer>
+      </section>
+    </div>
+  </main>
+
+  <dialog id="imageDialog"><button id="closeDialog" aria-label="닫기">×</button><img alt="확대된 카드 이미지"><p></p></dialog>
+  <script src="script.js"></script>
+</body>
+</html>
